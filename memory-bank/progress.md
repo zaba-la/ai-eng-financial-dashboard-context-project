@@ -7,6 +7,11 @@
 - Backend endpoints: `/health`, `/api/metrics` (+ `/b2b`, `/b2c`), `/facets`, `/summary`, `/categories/top`, `/comparison`, `/alerts`, all tested.
 - Quality gates green as of 2026-10-09: `npm run build` (no warnings), `npm run lint`, `npm test` (9, in UTC and `TZ=America/Mexico_City`), `pytest` (15). Lighthouse accessibility 100.
 
+## Frontend specs (branch `feature/frontend-specs`, 2026-12-04)
+
+- Spec-only deliverable in `frontend/specs/`, verified against the live OpenAPI (trail in `verification.md`). Not implemented yet.
+- Next: implement it in a later branch, following `components.md`. Pending PM decision on the 3-period moving average.
+
 ## Agent skills (branch `feature/agent-skills`, 2026-10-09)
 
 Community skills were installed with `npx skills add` into `.agents/skills/` (`.claude/skills` is a symlink to it), with versions pinned in `skills-lock.json`. The internal skill lives in `.skills/financial-data-formatting/` (course requirement) and is symlinked into `.agents/skills/` (repo convention from `AGENTS.md`).

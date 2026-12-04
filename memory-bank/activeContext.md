@@ -1,9 +1,15 @@
 # Active context
 
-_Last updated: 2026-10-09_
+_Last updated: 2026-12-04_
 
 ## Current focus
 
+Branch `feature/frontend-specs` (from `feature/agent-skills`): course exercise "spec-driven development". Specs only, **no implementation**. Everything lives in `frontend/specs/`:
+`api-types.ts`, `param-types.ts`, `components.md`, `README.md` (data contract), `verification.md`, `tsconfig.json` (`cd frontend/specs && npx tsc --noEmit`).
+Three features are specified: the date range filter, the anomaly alerts table, and the B2B vs B2C page (`#/comparison`).
+Open question for the PM: the alerts baseline is a cumulative mean, not the 3-period moving average they described (that would need a backend change).
+
+### Previous: 
 Branch `feature/agent-skills`: course exercise "apply agent skills". Pushed, PR open: https://github.com/zaba-la/ai-eng-financial-dashboard-context-project/pull/1
 
 1. Discovered and installed `accessibility` + `vercel-react-best-practices`.

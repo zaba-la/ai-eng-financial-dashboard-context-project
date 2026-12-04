@@ -1,0 +1,10 @@
+{
+  // Type-checks the spec files on their own: `cd frontend/specs && npx tsc --noEmit`
+  // Inherits the app's strict flags and the `@/*` alias from tsconfig.app.json.
+  "extends": "../tsconfig.app.json",
+  "compilerOptions": {
+    "strict": true,
+    "tsBuildInfoFile": null
+  },
+  "include": ["./*.ts"]
+}
